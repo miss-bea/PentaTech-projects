@@ -16,8 +16,11 @@ This creates several difficulties:
 - Some students may leave without collecting food.
 - Students who already know what they want before arriving cannot easily check availability in advance.
 
+<<<<<<< HEAD
 The initial student survey also raised related concerns about food variety, food quality and the organisation of cafeteria spaces. These concerns should be recorded, but the proposed software cannot directly improve food preparation, ingredients or the physical layout.
 
+=======
+>>>>>>> origin/Ademidotun-Adeyeri_25/0010
 ### Why this problem needs attention
 
 Students need a way to make informed meal choices before joining a queue. Cafeteria management also needs a clear way to publish availability and manage any advance reservations without preventing other students from buying meals through the existing walk-in process.
@@ -36,7 +39,11 @@ The system is intended to reduce uncertainty and make meal collection more organ
 
 Initial research was gathered through a short questionnaire completed by **7 students**. The questions covered queue frequency, meal periods, unavailable preferred meals, what students do when a meal is unavailable, meal preferences and interest in an advance information or reservation system.
 
+<<<<<<< HEAD
 This is a small convenience sample. The findings provide early indications of student experiences; they should not be treated as representative of the entire university.
+=======
+This is a small convenience sample. The findings provide early indications of student experiences; it should not be treated as representative of the entire university.
+>>>>>>> origin/Ademidotun-Adeyeri_25/0010
 
 ### 3.1 Survey findings
 
@@ -51,7 +58,11 @@ This is a small convenience sample. The findings provide early indications of st
 | Think advance meal information would be useful | 7 yes |
 | Would use a preference/reservation system | 6 yes; 1 no |
 
+<<<<<<< HEAD
 Other comments included long queues, waiting outside, concerns about food quality, repeated meals, a desire for more variety, and the need for more organised spaces. Some respondents did not provide additional comments.
+=======
+Other comments included long queues, waiting outside, concerns about food quality, repeated meals, a desire for more variety, and the need for more organised spaces.
+>>>>>>> origin/Ademidotun-Adeyeri_25/0010
 
 ### 3.2 What the findings suggest
 
