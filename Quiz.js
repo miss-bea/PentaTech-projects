@@ -31,4 +31,4 @@ function getMonthName(monthNumber) {
     return monthName;
 }
 
-module.exports = getMonthName;s
+module.exports = getMonthName;
