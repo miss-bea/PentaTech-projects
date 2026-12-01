@@ -1,4 +1,3 @@
-
 function getMonthName(month) {
     const months = [
         "January", "February", "March", "April",
@@ -13,10 +12,10 @@ function getMonthName(month) {
     }
 }
 
-// Input
-let month = prompt("Enter a month number (1-12):");
-
-// Display result
-console.log(getMonthName(Number(month)));
+// Prompt only in environments that provide prompt (for example, a browser).
+if (typeof prompt === "function") {
+    const month = prompt("Enter a month number (1-12):");
+    console.log(getMonthName(Number(month)));
+}
 
 module.exports = getMonthName;
